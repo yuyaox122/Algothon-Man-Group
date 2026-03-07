@@ -1,4 +1,4 @@
-# Algothon 2025: Man Group Track (5th Place)
+# Algothon 2026: Man Group Track (5th Place)
 
 ### Reverse-Engineering the Alpha: De-anonymization & Noise Recovery
 
